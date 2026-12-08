@@ -1,0 +1,5 @@
+validator,status,total_cases,valid_cases,invalid_cases,true_accepts,false_rejects,true_rejects,false_accepts,accuracy,detection_rate,false_acceptance_rate,false_rejection_rate,category_match_rate,compile_median_ns,compile_p95_ns,validation_median_ns,validation_p95_ns,validation_mean_ns,throughput_ops_per_sec
+ajv,ok,25,4,21,4,0,21,0,1,1,0,0,1,395083,732092,302.5,462.5,279.5,3577817.53
+zod,ok,25,4,21,4,0,21,0,1,1,0,0,1,44479,73968.9,1492.5,2731.2,1776.21,562996.49
+valibot,ok,25,4,21,4,0,21,0,1,1,0,0,0.9524,2166,6550,426.66,1204.2,566.09,1766503.56
+typebox,ok,25,4,21,4,0,21,0,1,1,0,0,1,22583,38541.45,1053.34,2077.54,1218.16,820910.23

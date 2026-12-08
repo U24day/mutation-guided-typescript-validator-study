@@ -1,0 +1,19 @@
+{
+  "schemaPath": "../schemas/user.schema.json",
+  "validPayload": {
+    "id": 1,
+    "name": "Uday",
+    "email": "uday@example.com",
+    "age": 20
+  },
+  "outputPath": "../results/phase2-results.jsonl",
+  "summaryJsonPath": "../results/phase2-summary.json",
+  "summaryCsvPath": "../results/phase2-summary.csv",
+  "benchmark": {
+    "compileWarmupRuns": 5,
+    "compileRuns": 50,
+    "validationWarmupIterations": 500,
+    "validationSamples": 200,
+    "validationBatchSize": 50
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "artifactTitle": "Mutation-Guided Evaluation of Runtime Validation of API Payloads in TypeScript",
+  "artifactVersion": "1.0.1-draft",
+  "publicationStatus": "NOT_PUBLISHED_LOCAL_DRAFT",
+  "generatedAt": "2026-12-08T17:02:45.532Z",
+  "latestRunId": "2026-12-08T17:02:44.153Z",
+  "scopeNote": "Reproduces only the single-schema local starter benchmark (schemas/user.schema.json). Does NOT contain or reproduce the manuscript's 294-schema / 117-API / 89,024-mutant / 11,320-valid-payload corpus.",
+  "manuscriptAuditStatus": {
+    "rawPerCaseOutcomes": {
+      "manuscriptCorpus": "MISSING",
+      "localStarter": "PARTIALLY_VERIFIED"
+    },
+    "exactCommandsAndEnvironment": {
+      "manuscriptCorpus": "MISSING",
+      "localStarter": "PARTIALLY_VERIFIED"
+    },
+    "executableRegenerationScripts": {
+      "manuscriptTables": "MISSING",
+      "localStarterAndSummaryTables": "PARTIALLY_VERIFIED"
+    },
+    "provenanceMetadataAndSeeds": {
+      "manuscriptCorpus": "MISSING",
+      "localStarter": "PARTIALLY_VERIFIED"
+    },
+    "rawToTableMapping": {
+      "manuscriptTables": "MISSING",
+      "localPackageTables": "VERIFIED"
+    }
+  },
+  "provenance": {
+    "randomSeed": null,
+    "generationMode": "deterministic_rule_based",
+    "schemasIncluded": [
+      {
+        "schemaId": "schemas/user.schema.json",
+        "$id": null,
+        "sourceApi": "MISSING_FROM_STARTER_REPO",
+        "sourceUrl": null,
+        "sha256": "65453262131f945eb66d72a37994e4e44a6307d87f3138219044e4e1327b4e60"
+      }
+    ],
+    "missingFromRepository": [
+      "293 remaining JSON Schema files (294 claimed in manuscript)",
+      "117 source API identifiers, URLs, versions, and retrieval timestamps",
+      "11,320 valid baseline/corpus payloads",
+      "89,024 verified-invalid mutant payloads and per-case outcomes",
+      "Original manuscript table/figure generation scripts and raw-to-table mapping"
+    ]
+  },
+  "environment": {
+    "capturedAt": "2026-12-08T17:02:45.525Z",
+    "nodeVersion": "v22.14.0",
+    "npmVersion": "11.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "osRelease": "25.5.0",
+    "cpuModel": "Apple M1",
+    "cpuCount": 8,
+    "dependencies": {
+      "ajv": "8.20.0",
+      "ajv-formats": "3.0.1",
+      "zod": "4.6.7",
+      "valibot": "1.6.0",
+      "@sinclair/typebox": "0.34.52"
+    }
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 52,
+      "sha256": "d125a76cc3b9ab08582984ab4fac24c06e82a000b9e30bd6a08cd76dd3e3dad8"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 745,
+      "sha256": "83251648b790b4792f532e47dc9488672aab3ad38ca39939c32e28736c1f9b10"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1954,
+      "sha256": "2299f7c93fb47de5eaaa0548d89f970e1da0f67af178385b787a0fbbf0f84ad5"
+    },
+    {
+      "path": "documentation/MANUSCRIPT_DISCREPANCIES.md",
+      "bytes": 2621,
+      "sha256": "5840fa48c7b9b563a6f856b93386e04bfa18f46768fdc65de69ae9448ce46f77"
+    },
+    {
+      "path": "documentation/METHODOLOGY_AND_REPRODUCIBILITY.md",
+      "bytes": 5465,
+      "sha256": "f27f5ec0cb4e94057d328a923ee43b4a02c11ce8c776f9d8afc35d05c20bdc14"
+    },
+    {
+      "path": "figures/compile_latency_ns.svg",
+      "bytes": 1981,
+      "sha256": "b53a6bce02b70dc08e56fbbd6be10c2abe3aa27f90204c8ccccbeb7eab1db3c0"
+    },
+    {
+      "path": "figures/throughput_ops_sec.svg",
+      "bytes": 1997,
+      "sha256": "72a71a32d1e1dccab25be756dfefa4cf79288c84dbe0267764e065b81b211c3c"
+    },
+    {
+      "path": "figures/validation_latency_ns.svg",
+      "bytes": 1996,
+      "sha256": "d1fc830deecc921cca0cea222265f8cb1e4a7ee64a1120ddd1f5ce7071f4e776"
+    },
+    {
+      "path": "harness.mjs",
+      "bytes": 2962,
+      "sha256": "e0a7264f71db7ea231368cac2d6bb01290281cb4240f5a5e59896765d795c4f7"
+    },
+    {
+      "path": "harness_phase1_backup.mjs",
+      "bytes": 2962,
+      "sha256": "e0a7264f71db7ea231368cac2d6bb01290281cb4240f5a5e59896765d795c4f7"
+    },
+    {
+      "path": "outcomes.jsonl",
+      "bytes": 1111,
+      "sha256": "1546c267af19370e6b4c9cf104fece07d97842b5b4bdb79bff6a111653921c64"
+    },
+    {
+      "path": "outcomes_phase1_backup.jsonl",
+      "bytes": 1111,
+      "sha256": "1546c267af19370e6b4c9cf104fece07d97842b5b4bdb79bff6a111653921c64"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 4138,
+      "sha256": "20790ebeaa24da78c1f9736226a0e32ed0bde4cd3d3ed92cd4d49114d86b5f38"
+    },
+    {
+      "path": "package.json",
+      "bytes": 827,
+      "sha256": "f72a6bc05df8621812a3b49576648fefc1996e3c3ae54360e981d0a91b653b73"
+    },
+    {
+      "path": "phase2/adapters/ajv.mjs",
+      "bytes": 2032,
+      "sha256": "e8808cce193c1142a0a8791c8dd908b1b38b01ba181b2c01744feb1ef5b4bd35"
+    },
+    {
+      "path": "phase2/adapters/typebox.mjs",
+      "bytes": 4270,
+      "sha256": "b100b81a2f6859b388e45e5175caf23ef2a3b550967367d385206012b45e7c0a"
+    },
+    {
+      "path": "phase2/adapters/valibot.mjs",
+      "bytes": 3562,
+      "sha256": "823053cf20c42f3f6741d6d3f9a9906f7ad3779212afc1dd21dc4b37c1f445b0"
+    },
+    {
+      "path": "phase2/adapters/zod.mjs",
+      "bytes": 3321,
+      "sha256": "7eeb8a607df2ef8ab80bbbcd355afb8d3bc3c93c41a0171195065838f8c5a5ed"
+    },
+    {
+      "path": "phase2/config.json",
+      "bytes": 486,
+      "sha256": "9c796d9871cb7d03647468b0612fb85b6558356bf83a66c1218f5f4e4c430e8e"
+    },
+    {
+      "path": "phase2/mutation-engine.mjs",
+      "bytes": 13806,
+      "sha256": "8e4a44ea739cf72dea6fd06eeabc455d48e7719450b34c7a14374ed35d0c194b"
+    },
+    {
+      "path": "phase2/runner.mjs",
+      "bytes": 15799,
+      "sha256": "cbebde3e48f628b14a1221364196199055eeda6d46d6865b54a7d43f51864088"
+    },
+    {
+      "path": "reproducibility-package/README.md",
+      "bytes": 2621,
+      "sha256": "a04e598212a50cea32e6e22d3b4ffce7537420560ef031b5f460845dcd0f2355"
+    },
+    {
+      "path": "reproducibility-package/environment.json",
+      "bytes": 366,
+      "sha256": "48622092be71bd5250564359994b8138b03285d1e8e34cbd2726cb1665fd1bdc"
+    },
+    {
+      "path": "reproducibility-package/raw/outcomes.jsonl",
+      "bytes": 1111,
+      "sha256": "1546c267af19370e6b4c9cf104fece07d97842b5b4bdb79bff6a111653921c64"
+    },
+    {
+      "path": "reproducibility-package/raw/phase2-results.jsonl",
+      "bytes": 88860,
+      "sha256": "2d86dea28dab85709a77564c3dc6ccda5cb0e4d9493891e2aed2260bfa893432"
+    },
+    {
+      "path": "reproducibility-package/raw/phase2-results_backup.jsonl",
+      "bytes": 8337,
+      "sha256": "77ba2d8181fc7b61ee000f403e6cab2ece2c79a8b9e96829a786ff2eea07359e"
+    },
+    {
+      "path": "reproducibility-package/scripts/build-manifest.mjs",
+      "bytes": 6081,
+      "sha256": "65f15ccc0826d4fa9182253cd018084c517e93c0b1c555d19b9e86c91dc26b35"
+    },
+    {
+      "path": "reproducibility-package/scripts/generate-figures.mjs",
+      "bytes": 3935,
+      "sha256": "262d9da9669c88c8965f4dc8242ce137ccea19b909ab14bf57e8bd69c850db8e"
+    },
+    {
+      "path": "reproducibility-package/scripts/generate-tables.mjs",
+      "bytes": 11284,
+      "sha256": "1006dcc08abea4d08c392a4b45a1344a90f1ca9db32f95cd341e0a3b7c8767d2"
+    },
+    {
+      "path": "reproducibility-package/scripts/reproduce.mjs",
+      "bytes": 755,
+      "sha256": "340a317349aa03f0fe76cdd023513621f84de3a0096dfcac1e16a9ac8305b245"
+    },
+    {
+      "path": "reproducibility-package/tables/table-mapping.json",
+      "bytes": 2830,
+      "sha256": "f10da27b69c54274d68157abf5ce84487dd747d079fad0913ddab6618250937d"
+    },
+    {
+      "path": "reproducibility-package/tables/table1_validator_summary.csv",
+      "bytes": 726,
+      "sha256": "547758ee587f77d888e154e478cf2f2ce170c5ec0bab8404aa7cf3da3c85bec7"
+    },
+    {
+      "path": "reproducibility-package/tables/table2_operator_breakdown.csv",
+      "bytes": 1962,
+      "sha256": "9bd832d4d91e9568dfe066c71ca01b60918e4b6fd3038cc7780dfcd144d4a8af"
+    },
+    {
+      "path": "reproducibility-package/tables/table3_manuscript_comparison.csv",
+      "bytes": 470,
+      "sha256": "c5af624a0a591d884a3b356356d725c3b195562c5eaa449e2cdf0d36e6036fe3"
+    },
+    {
+      "path": "results/phase2-results.jsonl",
+      "bytes": 88860,
+      "sha256": "2d86dea28dab85709a77564c3dc6ccda5cb0e4d9493891e2aed2260bfa893432"
+    },
+    {
+      "path": "results/phase2-results_backup.jsonl",
+      "bytes": 8337,
+      "sha256": "77ba2d8181fc7b61ee000f403e6cab2ece2c79a8b9e96829a786ff2eea07359e"
+    },
+    {
+      "path": "results/phase2-summary.csv",
+      "bytes": 639,
+      "sha256": "e25074a4670ff09a9b42c454296a46145212ca4060bbff91dc046dc753988678"
+    },
+    {
+      "path": "results/phase2-summary.json",
+      "bytes": 10140,
+      "sha256": "1577d4fa150ddcaadee77effd5875d0e1aaa9706d2213585bd9b2fee804a98e5"
+    },
+    {
+      "path": "schemas/user.schema.json",
+      "bytes": 456,
+      "sha256": "65453262131f945eb66d72a37994e4e44a6307d87f3138219044e4e1327b4e60"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "recordType": "run_metadata",
+    "runId": "2026-12-08T17:02:44.153Z",
+    "timestamp": "2026-12-08T17:02:44.153Z",
+    "schemaPath": "schemas/user.schema.json",
+    "environment": {
+      "nodeVersion": "v22.14.0",
+      "platform": "darwin",
+      "arch": "arm64",
+      "osRelease": "25.5.0",
+      "cpuModel": "Apple M1",
+      "cpuCount": 8
+    },
+    "dependencies": {
+      "ajv": "8.20.0",
+      "ajv-formats": "3.0.1",
+      "zod": "4.6.7",
+      "valibot": "1.6.0",
+      "@sinclair/typebox": "0.34.52"
+    },
+    "benchmarkConfig": {
+      "compileWarmupRuns": 5,
+      "compileRuns": 50,
+      "validationWarmupIterations": 500,
+      "validationSamples": 200,
+      "validationBatchSize": 50
+    },
+    "sourceHashes": {
+      "config": "9c796d9871cb7d03647468b0612fb85b6558356bf83a66c1218f5f4e4c430e8e",
+      "schema": "65453262131f945eb66d72a37994e4e44a6307d87f3138219044e4e1327b4e60",
+      "runner": "cbebde3e48f628b14a1221364196199055eeda6d46d6865b54a7d43f51864088",
+      "mutationEngine": "8e4a44ea739cf72dea6fd06eeabc455d48e7719450b34c7a14374ed35d0c194b",
+      "adapters": {
+        "ajv": "e8808cce193c1142a0a8791c8dd908b1b38b01ba181b2c01744feb1ef5b4bd35",
+        "zod": "7eeb8a607df2ef8ab80bbbcd355afb8d3bc3c93c41a0171195065838f8c5a5ed",
+        "valibot": "823053cf20c42f3f6741d6d3f9a9906f7ad3779212afc1dd21dc4b37c1f445b0",
+        "typebox": "b100b81a2f6859b388e45e5175caf23ef2a3b550967367d385206012b45e7c0a"
+      }
+    },
+    "testSuiteSummary": {
+      "totalCases": 25,
+      "validCases": 4,
+      "invalidCases": 21,
+      "byMutationType": {
+        "valid_baseline": 1,
+        "valid_boundary": 2,
+        "valid_optional_omitted": 1,
+        "missing_required": 3,
+        "wrong_type": 10,
+        "below_minimum": 2,
+        "below_minlength": 1,
+        "invalid_format": 4,
+        "additional_property": 1
+      }
+    }
+  },
+  "validators": [
+    {
+      "validator": "ajv",
+      "status": "ok",
+      "correctness": {
+        "totalCases": 25,
+        "validCases": 4,
+        "invalidCases": 21,
+        "trueAccepts": 4,
+        "falseRejects": 0,
+        "trueRejects": 21,
+        "falseAccepts": 0,
+        "validationErrors": 0,
+        "accuracy": 1,
+        "detectionRate": 1,
+        "falseAcceptanceRate": 0,
+        "falseRejectionRate": 0,
+        "categoryMatchCount": 21,
+        "categoryMatchRate": 1,
+        "errorCategoryCounts": {
+          "missing_required": 3,
+          "invalid_type": 10,
+          "range_violation": 2,
+          "length_violation": 1,
+          "format_violation": 4,
+          "additional_properties": 1
+        }
+      },
+      "compileStats": {
+        "samples": 50,
+        "minNs": 313417,
+        "medianNs": 395083,
+        "p95Ns": 732092,
+        "meanNs": 446559.94,
+        "maxNs": 1285208,
+        "iqrNs": 103103.75,
+        "warmupRuns": 5,
+        "throughputCompilesPerSec": 2239.34
+      },
+      "validationStats": {
+        "overall": {
+          "samples": 5000,
+          "minNs": 37.5,
+          "medianNs": 302.5,
+          "p95Ns": 462.5,
+          "meanNs": 279.5,
+          "maxNs": 7587.5,
+          "iqrNs": 220.86,
+          "throughputOpsPerSec": 3577817.53
+        },
+        "validCases": {
+          "samples": 800,
+          "minNs": 78.34,
+          "medianNs": 100.41,
+          "p95Ns": 298.61,
+          "meanNs": 178.32,
+          "maxNs": 6266.66,
+          "iqrNs": 171.05
+        },
+        "invalidCases": {
+          "samples": 4200,
+          "minNs": 37.5,
+          "medianNs": 336.66,
+          "p95Ns": 477.75,
+          "meanNs": 298.77,
+          "maxNs": 7587.5,
+          "iqrNs": 219.17
+        }
+      }
+    },
+    {
+      "validator": "zod",
+      "status": "ok",
+      "correctness": {
+        "totalCases": 25,
+        "validCases": 4,
+        "invalidCases": 21,
+        "trueAccepts": 4,
+        "falseRejects": 0,
+        "trueRejects": 21,
+        "falseAccepts": 0,
+        "validationErrors": 0,
+        "accuracy": 1,
+        "detectionRate": 1,
+        "falseAcceptanceRate": 0,
+        "falseRejectionRate": 0,
+        "categoryMatchCount": 21,
+        "categoryMatchRate": 1,
+        "errorCategoryCounts": {
+          "missing_required": 3,
+          "invalid_type": 10,
+          "range_violation": 2,
+          "length_violation": 1,
+          "format_violation": 4,
+          "additional_properties": 1
+        }
+      },
+      "compileStats": {
+        "samples": 50,
+        "minNs": 42125,
+        "medianNs": 44479,
+        "p95Ns": 73968.9,
+        "meanNs": 51287.5,
+        "maxNs": 199333,
+        "iqrNs": 7593.25,
+        "warmupRuns": 5,
+        "throughputCompilesPerSec": 19497.93
+      },
+      "validationStats": {
+        "overall": {
+          "samples": 5000,
+          "minNs": 199.16,
+          "medianNs": 1492.5,
+          "p95Ns": 2731.2,
+          "meanNs": 1776.21,
+          "maxNs": 92375,
+          "iqrNs": 512.5,
+          "throughputOpsPerSec": 562996.49
+        },
+        "validCases": {
+          "samples": 800,
+          "minNs": 199.16,
+          "medianNs": 300.42,
+          "p95Ns": 1041.95,
+          "meanNs": 488.13,
+          "maxNs": 20187.5,
+          "iqrNs": 266.03
+        },
+        "invalidCases": {
+          "samples": 4200,
+          "minNs": 1020,
+          "medianNs": 1550.84,
+          "p95Ns": 2775.88,
+          "meanNs": 2021.56,
+          "maxNs": 92375,
+          "iqrNs": 486.87
+        }
+      }
+    },
+    {
+      "validator": "valibot",
+      "status": "ok",
+      "correctness": {
+        "totalCases": 25,
+        "validCases": 4,
+        "invalidCases": 21,
+        "trueAccepts": 4,
+        "falseRejects": 0,
+        "trueRejects": 21,
+        "falseAccepts": 0,
+        "validationErrors": 0,
+        "accuracy": 1,
+        "detectionRate": 1,
+        "falseAcceptanceRate": 0,
+        "falseRejectionRate": 0,
+        "categoryMatchCount": 20,
+        "categoryMatchRate": 0.9524,
+        "errorCategoryCounts": {
+          "missing_required": 6,
+          "invalid_type": 9,
+          "range_violation": 2,
+          "length_violation": 1,
+          "format_violation": 4,
+          "additional_properties": 1
+        }
+      },
+      "compileStats": {
+        "samples": 50,
+        "minNs": 2083,
+        "medianNs": 2166,
+        "p95Ns": 6550,
+        "meanNs": 2759.14,
+        "maxNs": 9916,
+        "iqrNs": 83,
+        "warmupRuns": 5,
+        "throughputCompilesPerSec": 362431.77
+      },
+      "validationStats": {
+        "overall": {
+          "samples": 5000,
+          "minNs": 150,
+          "medianNs": 426.66,
+          "p95Ns": 1204.2,
+          "meanNs": 566.09,
+          "maxNs": 39495.82,
+          "iqrNs": 176.89,
+          "throughputOpsPerSec": 1766503.56
+        },
+        "validCases": {
+          "samples": 800,
+          "minNs": 258.32,
+          "medianNs": 302.5,
+          "p95Ns": 737.62,
+          "meanNs": 439.62,
+          "maxNs": 39495.82,
+          "iqrNs": 29.17
+        },
+        "invalidCases": {
+          "samples": 4200,
+          "minNs": 150,
+          "medianNs": 431.68,
+          "p95Ns": 1244.16,
+          "meanNs": 590.18,
+          "maxNs": 8081.68,
+          "iqrNs": 277.48
+        }
+      }
+    },
+    {
+      "validator": "typebox",
+      "status": "ok",
+      "correctness": {
+        "totalCases": 25,
+        "validCases": 4,
+        "invalidCases": 21,
+        "trueAccepts": 4,
+        "falseRejects": 0,
+        "trueRejects": 21,
+        "falseAccepts": 0,
+        "validationErrors": 0,
+        "accuracy": 1,
+        "detectionRate": 1,
+        "falseAcceptanceRate": 0,
+        "falseRejectionRate": 0,
+        "categoryMatchCount": 21,
+        "categoryMatchRate": 1,
+        "errorCategoryCounts": {
+          "missing_required": 3,
+          "invalid_type": 13,
+          "range_violation": 2,
+          "length_violation": 1,
+          "format_violation": 4,
+          "additional_properties": 1
+        }
+      },
+      "compileStats": {
+        "samples": 50,
+        "minNs": 19583,
+        "medianNs": 22583,
+        "p95Ns": 38541.45,
+        "meanNs": 28287.5,
+        "maxNs": 207667,
+        "iqrNs": 1552.5,
+        "warmupRuns": 5,
+        "throughputCompilesPerSec": 35351.3
+      },
+      "validationStats": {
+        "overall": {
+          "samples": 5000,
+          "minNs": 261.66,
+          "medianNs": 1053.34,
+          "p95Ns": 2077.54,
+          "meanNs": 1218.16,
+          "maxNs": 19358.34,
+          "iqrNs": 173.57,
+          "throughputOpsPerSec": 820910.23
+        },
+        "validCases": {
+          "samples": 800,
+          "minNs": 753.34,
+          "medianNs": 910.84,
+          "p95Ns": 2870.14,
+          "meanNs": 1220.81,
+          "maxNs": 10587.5,
+          "iqrNs": 425.84
+        },
+        "invalidCases": {
+          "samples": 4200,
+          "minNs": 261.66,
+          "medianNs": 1059.59,
+          "p95Ns": 1909.16,
+          "meanNs": 1217.65,
+          "maxNs": 19358.34,
+          "iqrNs": 141.66
+        }
+      }
+    }
+  ],
+  "disagreements": [
+    {
+      "mutationId": "wrong_type_root_array",
+      "mutationType": "wrong_type",
+      "expectedAccepted": false,
+      "expectedCategory": "invalid_type",
+      "results": {
+        "ajv": {
+          "accepted": false,
+          "observedCategories": [
+            "invalid_type"
+          ],
+          "categoryMatched": true,
+          "medianNs": 219.16,
+          "p95Ns": 240.04
+        },
+        "zod": {
+          "accepted": false,
+          "observedCategories": [
+            "invalid_type"
+          ],
+          "categoryMatched": true,
+          "medianNs": 1434.17,
+          "p95Ns": 2182.67
+        },
+        "valibot": {
+          "accepted": false,
+          "observedCategories": [
+            "missing_required"
+          ],
+          "categoryMatched": false,
+          "medianNs": 431.25,
+          "p95Ns": 1646.72
+        },
+        "typebox": {
+          "accepted": false,
+          "observedCategories": [
+            "invalid_type"
+          ],
+          "categoryMatched": true,
+          "medianNs": 289.59,
+          "p95Ns": 354.2
+        }
+      }
+    }
+  ]
+}

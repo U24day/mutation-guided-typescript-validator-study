@@ -1,0 +1,6 @@
+metric,manuscript_reported,phase1_observed,phase2_backup_observed,phase2_regenerated_observed,status
+Schemas count,294,1,1,1,DISCREPANCY_MISSING_CORPUS
+Source APIs count,117,0,0,0,DISCREPANCY_MISSING_API_PROVENANCE
+Valid payloads per run,11320,1,1,4,DISCREPANCY_MISSING_PAYLOADS
+Invalid mutants per validator,89024,3,6,21,DISCREPANCY_MISSING_MUTANTS
+Validators evaluated,"4 (Ajv, Zod, Valibot, TypeBox)",1 (ajv),4 (typebox broken on email),4,VERIFIED_LOCAL_4_VALIDATORS

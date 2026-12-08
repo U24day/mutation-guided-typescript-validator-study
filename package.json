@@ -1,0 +1,25 @@
+{
+  "name": "ts_api_validator_research_starter",
+  "version": "1.0.0",
+  "description": "This is a **reconstruction starter**, not the original experiment code and not a reproduction of the paper's reported results.",
+  "main": "index.js",
+  "scripts": {
+    "phase1": "node harness.mjs",
+    "phase2": "node phase2/runner.mjs",
+    "tables": "node reproducibility-package/scripts/generate-tables.mjs",
+    "figures": "node reproducibility-package/scripts/generate-figures.mjs",
+    "reproduce": "node reproducibility-package/scripts/reproduce.mjs",
+    "test": "node phase2/runner.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.52",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "valibot": "^1.6.0",
+    "zod": "^4.6.7"
+  }
+}

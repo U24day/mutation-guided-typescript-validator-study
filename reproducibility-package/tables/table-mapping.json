@@ -1,0 +1,61 @@
+{
+  "rawSource": "raw/phase2-results.jsonl",
+  "runId": "2026-12-08T17:02:44.153Z",
+  "tables": {
+    "tables/table1_validator_summary.csv": {
+      "sourceRecordTypes": [
+        "compile_benchmark",
+        "case_result",
+        "validator_summary"
+      ],
+      "groupBy": "validator",
+      "fields": {
+        "total_cases": "count(case_result where validator == V)",
+        "valid_cases": "count(case_result where expectedAccepted == true)",
+        "invalid_cases": "count(case_result where expectedAccepted == false)",
+        "true_accepts": "count(case_result where expectedAccepted == true && accepted == true)",
+        "false_rejects": "count(case_result where expectedAccepted == true && accepted == false)",
+        "true_rejects": "count(case_result where expectedAccepted == false && accepted == false)",
+        "false_accepts": "count(case_result where expectedAccepted == false && accepted == true)",
+        "accuracy": "(true_accepts + true_rejects) / total_cases",
+        "detection_rate": "true_rejects / invalid_cases",
+        "false_acceptance_rate": "false_accepts / invalid_cases",
+        "false_rejection_rate": "false_rejects / valid_cases",
+        "category_match_rate": "count(invalid case_result where categoryMatched == true) / invalid_cases",
+        "compile_median_ns": "compile_benchmark.compileStats.medianNs",
+        "compile_p95_ns": "compile_benchmark.compileStats.p95Ns",
+        "case_median_of_medians_ns": "median(case_result.benchmark.medianNs)",
+        "case_median_of_p95s_ns": "median(case_result.benchmark.p95Ns)",
+        "pooled_summary_median_ns": "validator_summary.validationStats.overall.medianNs",
+        "pooled_summary_p95_ns": "validator_summary.validationStats.overall.p95Ns",
+        "pooled_mean_ns": "mean(case_result.benchmark.meanNs)",
+        "throughput_ops_per_sec": "1e9 / pooled_mean_ns"
+      }
+    },
+    "tables/table2_operator_breakdown.csv": {
+      "sourceRecordTypes": [
+        "case_result"
+      ],
+      "groupBy": [
+        "mutationType",
+        "validator"
+      ],
+      "fields": {
+        "cases": "count(case_result)",
+        "correct_count": "count(case_result where correct == true)",
+        "correctness_rate": "correct_count / cases",
+        "category_match_count": "count(case_result where categoryMatched == true)",
+        "median_latency_ns": "median(case_result.benchmark.medianNs)",
+        "median_p95_latency_ns": "median(case_result.benchmark.p95Ns)"
+      }
+    },
+    "tables/table3_manuscript_comparison.csv": {
+      "sourceRecordTypes": [
+        "run_metadata",
+        "outcomes.jsonl",
+        "phase2-results_backup.jsonl"
+      ],
+      "description": "Compares reported manuscript scale (294 schemas, 117 APIs, 89,024 mutants, 11,320 valid payloads) against observed repository artifacts."
+    }
+  }
+}
