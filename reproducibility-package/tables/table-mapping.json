@@ -1,6 +1,6 @@
 {
   "rawSource": "raw/phase2-results.jsonl",
-  "runId": "2026-12-08T17:02:44.153Z",
+  "runId": "2026-12-08T17:06:22.878Z",
   "tables": {
     "tables/table1_validator_summary.csv": {
       "sourceRecordTypes": [

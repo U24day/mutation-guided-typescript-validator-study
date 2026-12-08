@@ -1,8 +1,8 @@
 {
   "metadata": {
     "recordType": "run_metadata",
-    "runId": "2026-12-08T17:02:44.153Z",
-    "timestamp": "2026-12-08T17:02:44.153Z",
+    "runId": "2026-12-08T17:06:22.878Z",
+    "timestamp": "2026-12-08T17:06:22.878Z",
     "schemaPath": "schemas/user.schema.json",
     "environment": {
       "nodeVersion": "v22.14.0",
@@ -85,43 +85,43 @@
       },
       "compileStats": {
         "samples": 50,
-        "minNs": 313417,
-        "medianNs": 395083,
-        "p95Ns": 732092,
-        "meanNs": 446559.94,
-        "maxNs": 1285208,
-        "iqrNs": 103103.75,
+        "minNs": 331208,
+        "medianNs": 408583.5,
+        "p95Ns": 672066.85,
+        "meanNs": 451830.9,
+        "maxNs": 1035000,
+        "iqrNs": 150041.5,
         "warmupRuns": 5,
-        "throughputCompilesPerSec": 2239.34
+        "throughputCompilesPerSec": 2213.22
       },
       "validationStats": {
         "overall": {
           "samples": 5000,
-          "minNs": 37.5,
-          "medianNs": 302.5,
-          "p95Ns": 462.5,
-          "meanNs": 279.5,
-          "maxNs": 7587.5,
-          "iqrNs": 220.86,
-          "throughputOpsPerSec": 3577817.53
+          "minNs": 36.66,
+          "medianNs": 305,
+          "p95Ns": 440.04,
+          "meanNs": 278.52,
+          "maxNs": 6981.66,
+          "iqrNs": 226.66,
+          "throughputOpsPerSec": 3590406.43
         },
         "validCases": {
           "samples": 800,
-          "minNs": 78.34,
-          "medianNs": 100.41,
-          "p95Ns": 298.61,
-          "meanNs": 178.32,
-          "maxNs": 6266.66,
-          "iqrNs": 171.05
+          "minNs": 77.5,
+          "medianNs": 109.17,
+          "p95Ns": 296.66,
+          "meanNs": 178.73,
+          "maxNs": 6981.66,
+          "iqrNs": 163.55
         },
         "invalidCases": {
           "samples": 4200,
-          "minNs": 37.5,
-          "medianNs": 336.66,
-          "p95Ns": 477.75,
-          "meanNs": 298.77,
-          "maxNs": 7587.5,
-          "iqrNs": 219.17
+          "minNs": 36.66,
+          "medianNs": 338.32,
+          "p95Ns": 472.5,
+          "meanNs": 297.53,
+          "maxNs": 6122.5,
+          "iqrNs": 218.34
         }
       }
     },
@@ -154,43 +154,43 @@
       },
       "compileStats": {
         "samples": 50,
-        "minNs": 42125,
-        "medianNs": 44479,
-        "p95Ns": 73968.9,
-        "meanNs": 51287.5,
-        "maxNs": 199333,
-        "iqrNs": 7593.25,
+        "minNs": 40958,
+        "medianNs": 42729,
+        "p95Ns": 67285.05,
+        "meanNs": 48652.48,
+        "maxNs": 200541,
+        "iqrNs": 1718.75,
         "warmupRuns": 5,
-        "throughputCompilesPerSec": 19497.93
+        "throughputCompilesPerSec": 20553.94
       },
       "validationStats": {
         "overall": {
           "samples": 5000,
-          "minNs": 199.16,
-          "medianNs": 1492.5,
-          "p95Ns": 2731.2,
-          "meanNs": 1776.21,
-          "maxNs": 92375,
-          "iqrNs": 512.5,
-          "throughputOpsPerSec": 562996.49
+          "minNs": 209.18,
+          "medianNs": 1489.59,
+          "p95Ns": 2775.82,
+          "meanNs": 1808.82,
+          "maxNs": 60515,
+          "iqrNs": 507.5,
+          "throughputOpsPerSec": 552846.61
         },
         "validCases": {
           "samples": 800,
-          "minNs": 199.16,
-          "medianNs": 300.42,
-          "p95Ns": 1041.95,
-          "meanNs": 488.13,
-          "maxNs": 20187.5,
-          "iqrNs": 266.03
+          "minNs": 209.18,
+          "medianNs": 304.18,
+          "p95Ns": 998.4,
+          "meanNs": 509.15,
+          "maxNs": 19183.32,
+          "iqrNs": 245.83
         },
         "invalidCases": {
           "samples": 4200,
-          "minNs": 1020,
-          "medianNs": 1550.84,
-          "p95Ns": 2775.88,
-          "meanNs": 2021.56,
-          "maxNs": 92375,
-          "iqrNs": 486.87
+          "minNs": 996.66,
+          "medianNs": 1590.84,
+          "p95Ns": 2886.99,
+          "meanNs": 2056.38,
+          "maxNs": 60515,
+          "iqrNs": 498.74
         }
       }
     },
@@ -224,42 +224,42 @@
       "compileStats": {
         "samples": 50,
         "minNs": 2083,
-        "medianNs": 2166,
-        "p95Ns": 6550,
-        "meanNs": 2759.14,
+        "medianNs": 2167,
+        "p95Ns": 6735.9,
+        "meanNs": 2794.98,
         "maxNs": 9916,
-        "iqrNs": 83,
+        "iqrNs": 42,
         "warmupRuns": 5,
-        "throughputCompilesPerSec": 362431.77
+        "throughputCompilesPerSec": 357784.31
       },
       "validationStats": {
         "overall": {
           "samples": 5000,
-          "minNs": 150,
-          "medianNs": 426.66,
+          "minNs": 259.16,
+          "medianNs": 423.34,
           "p95Ns": 1204.2,
-          "meanNs": 566.09,
-          "maxNs": 39495.82,
-          "iqrNs": 176.89,
-          "throughputOpsPerSec": 1766503.56
+          "meanNs": 558.66,
+          "maxNs": 17668.34,
+          "iqrNs": 187.5,
+          "throughputOpsPerSec": 1789997.49
         },
         "validCases": {
           "samples": 800,
-          "minNs": 258.32,
+          "minNs": 259.16,
           "medianNs": 302.5,
-          "p95Ns": 737.62,
-          "meanNs": 439.62,
-          "maxNs": 39495.82,
-          "iqrNs": 29.17
+          "p95Ns": 822.62,
+          "meanNs": 402.21,
+          "maxNs": 17668.34,
+          "iqrNs": 37.5
         },
         "invalidCases": {
           "samples": 4200,
-          "minNs": 150,
-          "medianNs": 431.68,
-          "p95Ns": 1244.16,
-          "meanNs": 590.18,
-          "maxNs": 8081.68,
-          "iqrNs": 277.48
+          "minNs": 324.16,
+          "medianNs": 427.5,
+          "p95Ns": 1224.26,
+          "meanNs": 588.46,
+          "maxNs": 8841.68,
+          "iqrNs": 265.21
         }
       }
     },
@@ -292,43 +292,43 @@
       },
       "compileStats": {
         "samples": 50,
-        "minNs": 19583,
-        "medianNs": 22583,
-        "p95Ns": 38541.45,
-        "meanNs": 28287.5,
-        "maxNs": 207667,
-        "iqrNs": 1552.5,
+        "minNs": 19458,
+        "medianNs": 22667,
+        "p95Ns": 47939.95,
+        "meanNs": 29062.44,
+        "maxNs": 222708,
+        "iqrNs": 1146,
         "warmupRuns": 5,
-        "throughputCompilesPerSec": 35351.3
+        "throughputCompilesPerSec": 34408.67
       },
       "validationStats": {
         "overall": {
           "samples": 5000,
-          "minNs": 261.66,
-          "medianNs": 1053.34,
-          "p95Ns": 2077.54,
-          "meanNs": 1218.16,
-          "maxNs": 19358.34,
-          "iqrNs": 173.57,
-          "throughputOpsPerSec": 820910.23
+          "minNs": 260,
+          "medianNs": 1051.68,
+          "p95Ns": 2125.95,
+          "meanNs": 1214.08,
+          "maxNs": 10788.34,
+          "iqrNs": 174.16,
+          "throughputOpsPerSec": 823668.95
         },
         "validCases": {
           "samples": 800,
-          "minNs": 753.34,
-          "medianNs": 910.84,
-          "p95Ns": 2870.14,
-          "meanNs": 1220.81,
-          "maxNs": 10587.5,
-          "iqrNs": 425.84
+          "minNs": 751.68,
+          "medianNs": 910,
+          "p95Ns": 3030.99,
+          "meanNs": 1244.4,
+          "maxNs": 10788.34,
+          "iqrNs": 420.2
         },
         "invalidCases": {
           "samples": 4200,
-          "minNs": 261.66,
-          "medianNs": 1059.59,
-          "p95Ns": 1909.16,
-          "meanNs": 1217.65,
-          "maxNs": 19358.34,
-          "iqrNs": 141.66
+          "minNs": 260,
+          "medianNs": 1059.16,
+          "p95Ns": 1935.96,
+          "meanNs": 1208.31,
+          "maxNs": 8201.68,
+          "iqrNs": 140.84
         }
       }
     }
@@ -346,8 +346,8 @@
             "invalid_type"
           ],
           "categoryMatched": true,
-          "medianNs": 219.16,
-          "p95Ns": 240.04
+          "medianNs": 220,
+          "p95Ns": 246.7
         },
         "zod": {
           "accepted": false,
@@ -355,8 +355,8 @@
             "invalid_type"
           ],
           "categoryMatched": true,
-          "medianNs": 1434.17,
-          "p95Ns": 2182.67
+          "medianNs": 1417.5,
+          "p95Ns": 1865.5
         },
         "valibot": {
           "accepted": false,
@@ -364,8 +364,8 @@
             "missing_required"
           ],
           "categoryMatched": false,
-          "medianNs": 431.25,
-          "p95Ns": 1646.72
+          "medianNs": 427.92,
+          "p95Ns": 1645.88
         },
         "typebox": {
           "accepted": false,
@@ -373,8 +373,8 @@
             "invalid_type"
           ],
           "categoryMatched": true,
-          "medianNs": 289.59,
-          "p95Ns": 354.2
+          "medianNs": 290,
+          "p95Ns": 347.5
         }
       }
     }

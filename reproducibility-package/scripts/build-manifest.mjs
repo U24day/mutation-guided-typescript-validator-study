@@ -79,6 +79,7 @@ const trackedRepoFiles = [
   ".gitignore",
   "LICENSE",
   "README.md",
+  "paper.pdf",
   "package.json",
   "package-lock.json",
   "harness.mjs",

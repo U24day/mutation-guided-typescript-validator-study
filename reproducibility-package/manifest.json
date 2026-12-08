@@ -2,8 +2,8 @@
   "artifactTitle": "Mutation-Guided Evaluation of Runtime Validation of API Payloads in TypeScript",
   "artifactVersion": "1.0.1-draft",
   "publicationStatus": "NOT_PUBLISHED_LOCAL_DRAFT",
-  "generatedAt": "2026-12-08T17:02:45.532Z",
-  "latestRunId": "2026-12-08T17:02:44.153Z",
+  "generatedAt": "2026-12-08T17:06:24.204Z",
+  "latestRunId": "2026-12-08T17:06:22.878Z",
   "scopeNote": "Reproduces only the single-schema local starter benchmark (schemas/user.schema.json). Does NOT contain or reproduce the manuscript's 294-schema / 117-API / 89,024-mutant / 11,320-valid-payload corpus.",
   "manuscriptAuditStatus": {
     "rawPerCaseOutcomes": {
@@ -48,7 +48,7 @@
     ]
   },
   "environment": {
-    "capturedAt": "2026-12-08T17:02:45.525Z",
+    "capturedAt": "2026-12-08T17:06:24.198Z",
     "nodeVersion": "v22.14.0",
     "npmVersion": "11.3.0",
     "platform": "darwin",
@@ -77,8 +77,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1954,
-      "sha256": "2299f7c93fb47de5eaaa0548d89f970e1da0f67af178385b787a0fbbf0f84ad5"
+      "bytes": 3574,
+      "sha256": "3b706346bead38bd9cbe1c3aab6fbbc2c16a2768e749216eac6560db98e08e1d"
     },
     {
       "path": "documentation/MANUSCRIPT_DISCREPANCIES.md",
@@ -92,18 +92,18 @@
     },
     {
       "path": "figures/compile_latency_ns.svg",
-      "bytes": 1981,
-      "sha256": "b53a6bce02b70dc08e56fbbd6be10c2abe3aa27f90204c8ccccbeb7eab1db3c0"
+      "bytes": 1983,
+      "sha256": "272d7896860d9aaa10cb02cdc9bbcb937935c0c4355859518d30364f97a5472b"
     },
     {
       "path": "figures/throughput_ops_sec.svg",
       "bytes": 1997,
-      "sha256": "72a71a32d1e1dccab25be756dfefa4cf79288c84dbe0267764e065b81b211c3c"
+      "sha256": "7cb66101f09d4f45d6969a5a6b21a695f1c0dcb897a658f323d465f85f4366da"
     },
     {
       "path": "figures/validation_latency_ns.svg",
-      "bytes": 1996,
-      "sha256": "d1fc830deecc921cca0cea222265f8cb1e4a7ee64a1120ddd1f5ce7071f4e776"
+      "bytes": 1995,
+      "sha256": "90408d4d21d3b59aa496bd8c871c58bcae9de0bb713f515359f6a6947cf9e42a"
     },
     {
       "path": "harness.mjs",
@@ -134,6 +134,11 @@
       "path": "package.json",
       "bytes": 827,
       "sha256": "f72a6bc05df8621812a3b49576648fefc1996e3c3ae54360e981d0a91b653b73"
+    },
+    {
+      "path": "paper.pdf",
+      "bytes": 198289,
+      "sha256": "aee64e15802a67b858a859c9be4eb9fc955d3153c702acfa7464c536cd25c3cb"
     },
     {
       "path": "phase2/adapters/ajv.mjs",
@@ -178,7 +183,7 @@
     {
       "path": "reproducibility-package/environment.json",
       "bytes": 366,
-      "sha256": "48622092be71bd5250564359994b8138b03285d1e8e34cbd2726cb1665fd1bdc"
+      "sha256": "9146f2022985ca8f719823ad05033dae9206e4860fc8f223ec3e0a1511614b83"
     },
     {
       "path": "reproducibility-package/raw/outcomes.jsonl",
@@ -187,8 +192,8 @@
     },
     {
       "path": "reproducibility-package/raw/phase2-results.jsonl",
-      "bytes": 88860,
-      "sha256": "2d86dea28dab85709a77564c3dc6ccda5cb0e4d9493891e2aed2260bfa893432"
+      "bytes": 88865,
+      "sha256": "4171ca44677a883abbc84ffe901e677bbc6ba4fe9873048b3efcbc193ea32d98"
     },
     {
       "path": "reproducibility-package/raw/phase2-results_backup.jsonl",
@@ -197,8 +202,8 @@
     },
     {
       "path": "reproducibility-package/scripts/build-manifest.mjs",
-      "bytes": 6081,
-      "sha256": "65f15ccc0826d4fa9182253cd018084c517e93c0b1c555d19b9e86c91dc26b35"
+      "bytes": 6096,
+      "sha256": "0aa8907ca109ad296cffa316b08fe33c6ef915671449753bf7776eb88773fd77"
     },
     {
       "path": "reproducibility-package/scripts/generate-figures.mjs",
@@ -218,17 +223,17 @@
     {
       "path": "reproducibility-package/tables/table-mapping.json",
       "bytes": 2830,
-      "sha256": "f10da27b69c54274d68157abf5ce84487dd747d079fad0913ddab6618250937d"
+      "sha256": "142cc43ff033dd130d64fde3d6daaceec902b55d7f19c9f687dbb1f1c5fd457f"
     },
     {
       "path": "reproducibility-package/tables/table1_validator_summary.csv",
-      "bytes": 726,
-      "sha256": "547758ee587f77d888e154e478cf2f2ce170c5ec0bab8404aa7cf3da3c85bec7"
+      "bytes": 740,
+      "sha256": "44ca6d564ec957cd7e46d0c985e9f116d8acb2bb73d1403292220bb3966b0113"
     },
     {
       "path": "reproducibility-package/tables/table2_operator_breakdown.csv",
-      "bytes": 1962,
-      "sha256": "9bd832d4d91e9568dfe066c71ca01b60918e4b6fd3038cc7780dfcd144d4a8af"
+      "bytes": 1958,
+      "sha256": "8d2adc6273f732bc8cd29b78731eab53656f1169996f343a65fddc375d507365"
     },
     {
       "path": "reproducibility-package/tables/table3_manuscript_comparison.csv",
@@ -237,8 +242,8 @@
     },
     {
       "path": "results/phase2-results.jsonl",
-      "bytes": 88860,
-      "sha256": "2d86dea28dab85709a77564c3dc6ccda5cb0e4d9493891e2aed2260bfa893432"
+      "bytes": 88865,
+      "sha256": "4171ca44677a883abbc84ffe901e677bbc6ba4fe9873048b3efcbc193ea32d98"
     },
     {
       "path": "results/phase2-results_backup.jsonl",
@@ -247,13 +252,13 @@
     },
     {
       "path": "results/phase2-summary.csv",
-      "bytes": 639,
-      "sha256": "e25074a4670ff09a9b42c454296a46145212ca4060bbff91dc046dc753988678"
+      "bytes": 649,
+      "sha256": "fa80171a337e1ea70cccf460601e2f839a49c66d186c05eb85b96367511212e3"
     },
     {
       "path": "results/phase2-summary.json",
-      "bytes": 10140,
-      "sha256": "1577d4fa150ddcaadee77effd5875d0e1aaa9706d2213585bd9b2fee804a98e5"
+      "bytes": 10134,
+      "sha256": "19d78e8c069cc231a20e3a22fe7e072ecf0e96e2babfc8d546a53f28cd1bb120"
     },
     {
       "path": "schemas/user.schema.json",

@@ -5,14 +5,14 @@
   <line x1="110" y1="66" x2="110" y2="286" stroke="#cbd5e1" stroke-width="1" />
   <text x="98" y="95" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">ajv</text>
   <rect x="110" y="74" width="520.0" height="32" rx="4" fill="#2563eb" />
-  <text x="638.0" y="95" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">3,577,853.37 ops/s</text>
+  <text x="638.0" y="95" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">3,590,411.59 ops/s</text>
   <text x="98" y="145" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">zod</text>
-  <rect x="110" y="124" width="81.8" height="32" rx="4" fill="#7c3aed" />
-  <text x="199.8" y="145" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">562,995.22 ops/s</text>
+  <rect x="110" y="124" width="80.1" height="32" rx="4" fill="#7c3aed" />
+  <text x="198.1" y="145" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">552,846.73 ops/s</text>
   <text x="98" y="195" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">valibot</text>
-  <rect x="110" y="174" width="256.7" height="32" rx="4" fill="#059669" />
-  <text x="374.7" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">1,766,502.31 ops/s</text>
+  <rect x="110" y="174" width="259.2" height="32" rx="4" fill="#059669" />
+  <text x="377.2" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">1,789,996.21 ops/s</text>
   <text x="98" y="245" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">typebox</text>
   <rect x="110" y="224" width="119.3" height="32" rx="4" fill="#d97706" />
-  <text x="237.3" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">820,911.57 ops/s</text>
+  <text x="237.3" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#334155">823,668.14 ops/s</text>
 </svg>
